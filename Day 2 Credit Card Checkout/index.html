@@ -1,25 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <!-- CSS only -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
-<!-- JavaScript Bundle with Popper -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500&family=Maven+Pro&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="Day 2 Credit Card Checkout/css/styles.css">
-    <title>Checkout!</title>
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+  <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Checkout!</title>
+</head>
   <body>
     <section>
   <div class="container py-5 vh-100">
     <div class="row d-flex justify-content-center" >
       <div class="col-md-9 col-lg-7 col-xl-5" style="padding: 0;">
         <div class="card">
-          <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-forms/img1.webp"
-            class="card-img-top" alt="Black Chair" />
           <div class="card-body">
             <div class="card-title d-flex justify-content-between mb-0">
               <p class="text-muted mb-0">Retro Chair</p>
@@ -27,7 +22,8 @@
             </div>
           </div>
           <div class="rounded-bottom" style="background-color: #EDE4E0;">
-            <div class="card-body">
+            <fieldset class="card-body" disabled>
+              <p class="small text-muted">Checkout demo. Fields are disabled.</p>
 
               <div class="form-outline mb-3">
                 <input type="text" id="formControlLgXM8" class="form-control"
@@ -37,19 +33,19 @@
               <div class="row mb-3">
                 <div class="col-6">
                   <div class="form-outline">
-                    <input type="password" id="formControlLgExpk8" class="form-control"
+                    <input type="text" id="formControlLgExpk8" class="form-control"
                       placeholder="MM/YYYY" />
                   </div>
                 </div>
                 <div class="col-6">
                   <div class="form-outline">
-                    <input type="password" id="formControlLgcvv8" class="form-control" placeholder="CVV" />
+                    <input type="text" id="formControlLgcvv8" class="form-control" placeholder="CVV" />
                   </div>
                 </div>
               </div>
 
-              <button class="btn btn-outline-dark" style="width: 100%;">Order now</button>
-            </div>
+              <button type="button" class="btn btn-outline-dark" style="width: 100%;">Order now</button>
+            </fieldset>
           </div>
         </div>
       </div>
